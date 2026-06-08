@@ -42,7 +42,7 @@ catalogs:
     simple-git-hooks: ^2.12.1
     taze: ^19.0.2
     typescript: ^5.8.2
-    vitest: ^3.0.9
+    vitest: ^3.2.6
     vue-tsc: ^2.2.8
 
   frontend:
